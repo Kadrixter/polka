@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'pl.kadrixter.polka'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'pl.kadrixter.polka'
+        minSdk 30
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        app {
+            // ten klucz musi zostać na zawsze - inaczej aktualizacje się nie zainstalują
+            storeFile rootProject.file('keystore/polka.keystore')
+            storePassword 'android'
+            keyAlias 'polka'
+            keyPassword 'android'
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.app }
+        debug { signingConfig signingConfigs.app }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

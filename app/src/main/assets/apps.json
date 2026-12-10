@@ -1,0 +1,10 @@
+[
+  {"name": "Hopka", "repo": "Kadrixter/gra-app", "pkg": "pl.kadrixter.gra", "asset": "gra.apk", "desc": "Motor, hopki i salta"},
+  {"name": "Project GP", "repo": "Kadrixter/Project-GP", "pkg": "pl.kadrixter.projekt", "asset": "projekt.apk", "desc": "Gra motocyklowa"},
+  {"name": "Snake", "repo": "Kadrixter/snake-app", "pkg": "pl.kadrixter.snake", "asset": "snake.apk", "desc": "Wąż, który przechodzi przez ściany"},
+  {"name": "Plan Lekcji", "repo": "Kadrixter/plan-zajec-app", "pkg": "pl.kadrixter.planzajec", "asset": "plan-zajec.apk", "desc": "Plan zajęć z powiadomieniami"},
+  {"name": "Notify", "repo": "Kadrixter/notify", "pkg": "com.kadrixter.notify", "asset": "notify.apk", "desc": "Czyta powiadomienia na głos przez BT"},
+  {"name": "Menedżer pobierania", "repo": "Kadrixter/menedzer-pobierania-android", "pkg": "pl.kadrixter.pobieranie", "asset": "MenedzerPobierania-{v}.apk", "desc": "Pobieranie w tle ze wznawianiem"},
+  {"name": "Budzik 200%", "repo": "Kadrixter/budzik-app", "pkg": "pl.kadrixter.budzik", "asset": "Budzik200.apk", "desc": "Budzik na pełną głośność", "private": true},
+  {"name": "Półka", "repo": "Kadrixter/polka", "pkg": "pl.kadrixter.polka", "asset": "polka.apk", "desc": "Ta apka"}
+]
