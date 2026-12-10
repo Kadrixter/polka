@@ -5,6 +5,7 @@
   {"name": "Plan Lekcji", "repo": "Kadrixter/plan-zajec-app", "pkg": "pl.kadrixter.planzajec", "asset": "plan-zajec.apk", "desc": "Plan zajęć z powiadomieniami"},
   {"name": "Notify", "repo": "Kadrixter/notify", "pkg": "com.kadrixter.notify", "asset": "notify.apk", "desc": "Czyta powiadomienia na głos przez BT"},
   {"name": "Menedżer pobierania", "repo": "Kadrixter/menedzer-pobierania-android", "pkg": "pl.kadrixter.pobieranie", "asset": "MenedzerPobierania-{v}.apk", "desc": "Pobieranie w tle ze wznawianiem"},
+  {"name": "Down", "repo": "Kadrixter/down", "pkg": "pl.kadrixter.down", "asset": "down.apk", "desc": "Filmy, MP3 i zdjęcia z linku"},
   {"name": "Budzik 200%", "repo": "Kadrixter/budzik-app", "pkg": "pl.kadrixter.budzik", "asset": "Budzik200.apk", "desc": "Budzik na pełną głośność", "private": true},
   {"name": "Półka", "repo": "Kadrixter/polka", "pkg": "pl.kadrixter.polka", "asset": "polka.apk", "desc": "Ta apka"}
 ]
